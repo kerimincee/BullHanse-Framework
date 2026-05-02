@@ -1,0 +1,17 @@
+customer_app/vendor/
+customer_app/node_modules/
+customer_app/.env
+customer_app/storage/*.pdf
+customer_app/storage/framework/cache/data/*
+customer_app/storage/framework/views/*.php
+customer_app/storage/framework/sessions/*
+customer_app/storage/logs/*.log
+seller_app/vendor/
+seller_app/node_modules/
+seller_app/.env
+seller_app/storage/*.pdf
+seller_app/storage/framework/cache/data/*
+seller_app/storage/framework/views/*.php
+seller_app/storage/framework/sessions/*
+seller_app/storage/logs/*.log
+.DS_Store
